@@ -69,3 +69,9 @@
 真实试验按顺序运行 `scripts/prepare-live-source.ps1`、`scripts/render-live-preview.ps1`、`scripts/create-live-draft.ps1`。最后一个默认隔离保存，显式加 `-Publish` 才登记新草稿首页。配置来自未提交的 `config/local.json`；人工计划位于 `work/plans/live-edit-plan.json`。先完成剪映应用验收，再连接自动规划与精修。说明见 `docs/production-pilot.md`、`docs/compatibility-matrix.md` 和 `docs/plugin-design.md`。
 
 ChatCut和Remotion官方插件按用户要求保持原样。需要用户转交其他项目的最小调整提示词见 [上游协作提示词](docs/upstream-handoff-prompts.md)，当前无必须阻塞本机试验的上游改动。
+
+---
+
+<!-- jedliuai-footer -->
+由 [Jed杰德](https://jedliuai.com/) 维护 · 用 AI 重构工作、生活与创作。<br />
+更多我用 AI 做的工具和教程：[jedliuai.com](https://jedliuai.com/)
